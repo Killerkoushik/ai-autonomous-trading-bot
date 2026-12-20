@@ -1,0 +1,10 @@
+[Unit]
+Description=Spot Observer local night review
+
+[Timer]
+OnCalendar=*-*-* 02:00:00 Asia/Kolkata
+AccuracySec=1s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

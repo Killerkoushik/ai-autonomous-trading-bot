@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Spot Observer
+Comment=Check the research report and configure private connections
+Exec=/usr/bin/python3 "/home/xforce/Desktop/Projects/AI Autonomous Trading Bot/desktop.py"
+Icon=utilities-system-monitor
+Terminal=false
+Categories=Office;Finance;

@@ -1,0 +1,47 @@
+# Percentages use whole numbers. A change needs a new exam and explicit approval.
+[account]
+market = "Binance Spot"
+pair = "BTCUSDT" # Reference for the original historical study
+# One shared virtual portfolio. Only one hypothetical position at a time.
+watchlist = ["BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT", "XRPUSDT", "DOGEUSDT"]
+maximum_spread_percent = 0.10 # Live research only
+minutes_per_candle = 1
+starting_usdt = 20
+benchmark = "USDT cash"
+leverage = 1
+daily_goal_percent = [7, 14] # Aspirational only. Never force a trade.
+
+[safety]
+risk_per_trade_percent = 1
+stop_for_day_percent = 3
+shutdown_drawdown_percent = 15
+require_smaller_drawdown_every_period = true
+require_better_return_every_period = true
+require_permission_for_each_action = true
+research_only = true
+kill_switch = true
+maximum_price_age_seconds = 90
+maximum_clock_error_seconds = 5
+
+[research]
+# Estimates, per side. Spot has no perpetual funding. No borrowing.
+fee_percent = 0.10
+slippage_percent = 0.05
+funding_percent = 0
+minimum_order_usdt = 5 # Simplifying estimate, historical filter changes unknown
+quantity_step_btc = 0.00001 # Estimate
+stop_candidates_percent = [1.5, 2.0]
+take_profit_in_risk_units = 2
+maximum_hold_minutes = 4320
+lookback_minutes = 60
+free_fall_from_high_percent = 4
+nervous_range_percent = 3
+calm_uptrend_percent = 0.6
+range_rebound_fraction = 0.15
+minimum_range_percent = 1
+
+[schedule]
+timezone = "Asia/Kolkata"
+review_time = "02:00"
+daily_message_time = "08:00"
+channel = "Telegram"

@@ -1,0 +1,11 @@
+[Unit]
+Description=Read-only Spot Observer night review
+
+[Service]
+WorkingDirectory=/home/xforce/Desktop/Projects/AI Autonomous Trading Bot
+UMask=0077
+NoNewPrivileges=yes
+Environment="PATH=/home/xforce/.nvm/versions/node/v26.14.0/bin:/usr/local/bin:/usr/bin:/bin"
+Type=oneshot
+ExecStart=/usr/bin/python3 night.py
+TimeoutStartSec=18min

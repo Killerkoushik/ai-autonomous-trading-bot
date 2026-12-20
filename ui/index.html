@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Spot Observer</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<template id="logo">
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+<circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.5" opacity=".48"/>
+<path d="M28 7A14 14 0 1 0 32 18M26 18a8 8 0 1 1-8-8M18 18L31 5" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
+<circle cx="18" cy="18" r="3" fill="currentColor"/></svg><strong>Spot Observer</strong>
+</template>
+<div id="workspace" hidden>
+  <header><div class="brand"></div><div class="grow"></div><span class="lock">● &nbsp; Orders locked</span><button id="accountButton" data-action="portal" title="Opens Binance in your browser. This does not link your account.">Binance login ↗</button></header>
+  <nav id="nav"></nav>
+  <main id="content"></main>
+</div>
+<div id="toast" role="status" hidden></div>
+<script>/*APP*/</script>
+</body></html>

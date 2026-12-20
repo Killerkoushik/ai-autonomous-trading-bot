@@ -1,0 +1,35 @@
+# Local market archives, runtime state and generated reports
+/data/
+/state/*
+!/state/.gitkeep
+/reports/*
+!/reports/agents.md
+!/reports/stress.md
+/STOP
+*.log
+*.sqlite*
+*.db
+*.db-*
+
+# Python environments and caches
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local credentials, private settings and attachments
+.env*
+*.secret
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.*
+secrets.*
+/secrets/
+/.aws/
+/.codex-attachments/
+/.codex/*
+!/.codex/config.toml
+!/.codex/agents/

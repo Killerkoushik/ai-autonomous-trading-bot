@@ -1,0 +1,16 @@
+[Unit]
+Description=Multi-pair Binance Spot research observer (no order capability)
+StartLimitIntervalSec=0
+
+[Service]
+WorkingDirectory=/home/xforce/Desktop/Projects/AI Autonomous Trading Bot
+UMask=0077
+NoNewPrivileges=yes
+Environment="PATH=/home/xforce/.nvm/versions/node/v26.14.0/bin:/usr/local/bin:/usr/bin:/bin"
+Type=simple
+ExecStart=/usr/bin/python3 -u coordinator.py watch
+Restart=always
+RestartSec=15s
+
+[Install]
+WantedBy=default.target
